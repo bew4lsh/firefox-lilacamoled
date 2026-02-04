@@ -1,21 +1,21 @@
 :root {
-	--dark_color1: #30333d;
-	--dark_color2: #292b34;
-	--dark_color3: #585e74;
-	--dark_color4: #30333d;
+	--dark_color1: #000000;
+	--dark_color2: #110d1a;
+	--dark_color3: #4c3a70;
+	--dark_color4: #000000;
 
-	--word_color1: #ccaced;
-	--word_color2: #c0c0c0;
-	--word_color3: #dfd7d7;
+	--word_color1: #c79aff;
+	--word_color2: #d8b4ff;
+	--word_color3: #e8d8ff;
 
-	--light_color1: #e1e0e6;
-	--light_color2: #adabb9;
-	--light_color3: #9795a3;
-	--light_color4: #878492;
+	--light_color1: #e8d8ff;
+	--light_color2: #d8b4ff;
+	--light_color3: #c79aff;
+	--light_color4: #b58fff;
 
-	--other_color1: #332e56;
-	--other_color2: #4b4757;
-	--other_color3: #33313c;
+	--other_color1: #110d1a;
+	--other_color2: #4c3a70;
+	--other_color3: #110d1a;
 }
 /*================ LIGHT THEME ================*/
 @media {
@@ -52,15 +52,15 @@
 /*============== PRIVATE THEME ==============*/
 @media {
 :root[privatebrowsingmode=temporary] {
-	--base_color1: #291D4F;
-	--base_color2: #3C3376;
-	--base_color3: #4F499D;
-	--base_color4: #625FC4;
+	--base_color1: #000000;
+	--base_color2: #110d1a;
+	--base_color3: #4c3a70;
+	--base_color4: #b58fff;
 
-	--outer_color1: #E571F0;
-	--outer_color2: #D9CAF1;
-	--outer_color3: #FFF5FF;
+	--outer_color1: #ff6f9b;
+	--outer_color2: #e0c1ff;
+	--outer_color3: #e8d8ff;
 
-	--orbit_color: #B39FE3;
+	--orbit_color: #c79aff;
 }
 }

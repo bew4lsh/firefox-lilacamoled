@@ -1,42 +1,42 @@
 #fullscr-toggler { background-color: rgba(0, 0, 0, 0) !important; }
 :root {
-  --uc-bg-color: #1F1D29;
+  --uc-bg-color: #000000;
   --uc-show-new-tab-button: none;
   --uc-show-tab-separators: none;
   --uc-tab-separators-color: none;
   --uc-tab-separators-width: none;
-  --uc-tab-fg-color: #9BCED7;
+  --uc-tab-fg-color: #c79aff;
   --autocomplete-popup-background: var(--mff-bg) !important;
   --default-arrowpanel-background: var(--mff-bg) !important;
-  --default-arrowpanel-color: #fefefa !important;
+  --default-arrowpanel-color: #e8d8ff !important;
   --lwt-toolbarbutton-icon-fill: var(--mff-icon-color) !important;
-  --panel-disabled-color: #f9f9fa80;
+  --panel-disabled-color: #e8d8ff80;
   --toolbar-bgcolor: var(--mff-bg) !important;
   --urlbar-separator-color: transparent !important;
-  --mff-bg: #1F1D29;
-  --mff-icon-color: #9BCED7;
+  --mff-bg: #000000;
+  --mff-icon-color: #c79aff;
   --mff-nav-toolbar-padding: 8px;
   --mff-sidebar-bg: var(--mff-bg);
-  --mff-sidebar-color: #F1CA93;
+  --mff-sidebar-color: #d8b4ff;
   --mff-tab-border-radius: 0px;
-  --mff-tab-color: #EA6F91;
+  --mff-tab-color: #ff6f9b;
   --mff-tab-font-family: "FiraCode Nerd Font";
   --mff-tab-font-size: 11pt;
   --mff-tab-font-weight: 400;
   --mff-tab-height: 32px;
-  --mff-tab-pinned-bg: #9BCED7;
-  --mff-tab-selected-bg: #403C58;
-  --mff-tab-soundplaying-bg: #9c89b8;
-  --mff-urlbar-color: #98c1d9;
-  --mff-urlbar-focused-color: #403C58;
+  --mff-tab-pinned-bg: #c79aff;
+  --mff-tab-selected-bg: #110d1a;
+  --mff-tab-soundplaying-bg: #b58fff;
+  --mff-urlbar-color: #a8e6cf;
+  --mff-urlbar-focused-color: #110d1a;
   --mff-urlbar-font-family: "Fira Code";
   --mff-urlbar-font-size: 11pt;
   --mff-urlbar-font-weight: 700;
-  --mff-urlbar-results-color: #F1CA93;
+  --mff-urlbar-results-color: #d8b4ff;
   --mff-urlbar-results-font-family: "Fira Code";
   --mff-urlbar-results-font-size: 11pt;
   --mff-urlbar-results-font-weight: 700;
-  --mff-urlbar-results-url-color: #98c1d9;
+  --mff-urlbar-results-url-color: #a8e6cf;
 }
 
 #back-button > .toolbarbutton-icon{
@@ -55,10 +55,10 @@
 /* Options with pixel amounts could need to be adjusted, as this only works for my laptop's display */
 #titlebar {
   -moz-box-ordinal-group: 0 !important;
-} 
+}
 
 .tabbrowser-tab:not([fadein]),
-#tracking-protection-icon-container, 
+#tracking-protection-icon-container,
 #identity-box {
   display: none !important;
   border: none !important;
@@ -111,7 +111,7 @@
   color: var(--uc-tab-fg-color) !important;
 }
 #navigator-toolbox {
-  border-bottom: 0px solid #ea6f91 !important;
+  border-bottom: 0px solid #ff6f9b !important;
   background: var(--uc-bg-color) !important;
 }
 
